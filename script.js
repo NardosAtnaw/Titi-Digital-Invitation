@@ -415,10 +415,10 @@ function downloadThankyouCards() {
 /* ─── INTERNATIONALIZATION (I18N) ───────────────────────────── */
 const i18nData = {
     en: {
-        groom_name: "Eskias Wendimu",
+        groom_name: "Hiskyas Wondimu",
         bride_name: "Tehtina Melkamu",
-        couple_names: "Eskias Wendimu &amp; Tehtina Melkamu",
-        envelope_sub: "With great joy and gratitude, we cordially invite you to celebrate the wedding ceremony of our beloved children,",
+        couple_names: "Hiskyas Wondimu &amp; Tehtina Melkamu",
+        envelope_sub: "With great joy and gratitude, we cordially invite you to celebrate the wedding ceremony of",
         invitation_body: '“This is the day that the Lord has made; let us rejoice and be glad in it.”<br><strong>Psalm 118:24</strong><br><br>We warmly invite you to join us with your family and loved ones as we witness their marriage covenant and share in this joyful occasion.',
         std_main_title: "SAVE THE DATE",
         std_main_desc: 'The wedding ceremony will take place on:<br><strong>Saturday, January 9, 2027</strong><br>At <strong>1:00 PM (7:00 local Ethiopian time)</strong><br>International Evangelical Church (IEC)<br>Sarbet, opposite Kings Hotel, Addis Ababa.',
@@ -497,10 +497,10 @@ const i18nData = {
         wax_title: "Click to open"
     },
     am: {
-        groom_name: "እስክያስ ወንድሙ",
+        groom_name: "ህስክያስ ወንድሙ",
         bride_name: "ትህትና መልካሙ",
-        couple_names: "እስክያስ ወንድሙ እና ትህትና መልካሙ",
-        envelope_sub: "በታላቅ ደስታ እና ምስጋና የውድ ልጆቻችንን የሰርግ ሥነ-ሥርዓት እንድታከብሩ በአክብሮት ጋብዘንዎታል",
+        couple_names: "ህስክያስ ወንድሙ እና ትህትና መልካሙ",
+        envelope_sub: "በታላቅ ደስታ እና ምስጋና የሰርግ ሥነ-ሥርዓታችንን እንድታከብሩ በአክብሮት ጋብዘንዎታል",
         invitation_body: "«ይህች ቀን እግዚአብሔር የሠራት ናት፤ በእርስዋ ደስ ይበለን ሐሤትም እናድርግ።»<br><strong>መዝሙረ ዳዊት 118:24</strong><br><br>የቃል ኪዳናቸውን ምስክርነት ለመካፈል እና በዚህ አስደሳች በዓል ላይ ከቤተሰብዎ እና ከወዳጆችዎ ጋር አብረውን እንዲሆኑ በፍቅር እንጋብዛለን።",
         std_main_title: "ቀኑን ይያዙ",
         std_main_desc: 'የሰርጉ ሥነ-ሥርዓት የሚከናወነው፡<br><strong>ቅዳሜ ጥር 1 ቀን 2019 ዓ.ም (January 9, 2027)</strong><br>ከቀኑ <strong>7:00 ሰዓት (1:00 PM)</strong><br>ኢንተርናሽናል ኢቫንጄሊካል ቤተክርስቲያን (IEC)<br>ሳርቤት ከኪንግስ ሆቴል ፊት ለፊት፣ አዲስ አበባ።',
