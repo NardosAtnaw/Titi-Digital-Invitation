@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation — Eskias Wendimu &amp; Tehtina Melkamu</title>
+    <meta name="description"
+        content="You are cordially invited to celebrate the wedding ceremony of Eskias Wendimu & Tehtina Melkamu on Saturday, January 9, 2027 at International Evangelical Church (IEC), Sarbet, Addis Ababa.">
+
+    <!-- ── Open Graph (WhatsApp, iMessage, Facebook, Telegram, LinkedIn) ── -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Eskias Wendimu &amp; Tehtina Melkamu Wedding">
+    <meta property="og:title" content="You're Invited — Eskias Wendimu &amp; Tehtina Melkamu 💚">
+    <meta property="og:description"
+        content="Join us as we celebrate the wedding ceremony of Eskias Wendimu & Tehtina Melkamu. Saturday, January 9, 2027 · International Evangelical Church (IEC), Sarbet, Addis Ababa.">
+    <meta property="og:image" content="https://nardosatnaw.github.io/Sage-Digital-Invitation/main%20img2.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Eskias Wendimu and Tehtina Melkamu — Wedding Invitation">
+    <meta property="og:url" content="https://nardosatnaw.github.io/Sage-Digital-Invitation/">
+    <meta property="og:locale" content="en_US">
+
+    <!-- ── Twitter / X Card ── -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="You're Invited — Eskias Wendimu &amp; Tehtina Melkamu 💚">
+    <meta name="twitter:description"
+        content="Join us as we celebrate the wedding ceremony of Eskias Wendimu & Tehtina Melkamu. Saturday, January 9, 2027 · International Evangelical Church (IEC), Sarbet, Addis Ababa.">
+    <meta name="twitter:image" content="https://nardosatnaw.github.io/Sage-Digital-Invitation/main%20img2.jpg">
+    <meta name="twitter:image:alt" content="Eskias Wendimu and Tehtina Melkamu — Wedding Invitation">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700&family=Noto+Serif+Ethiopic:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Ambient Gold Dust Particle Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- =====================================================
+         ENVELOPE OVERLAY — two panels that split open
+    ====================================================== -->
+    <div id="envelope-overlay">
+        <div id="env-top-wrapper">
+            <div id="env-top"></div>
+        </div>
+        <div id="env-bottom"></div>
+        <div id="wax-seal" title="Click to open">
+            <img src="HT.png" alt="Wax Seal">
+        </div>
+    </div>
+
+    <!-- =====================================================
+         INVITATION CONTENT — one single continuous page
+    ====================================================== -->
+    <main id="invitation-main">
+        <div class="invitation-page" id="invitation-page">
+
+            <!-- =====================================================
+                 LANGUAGE SWITCHER (TOP RIGHT OF OPENED INVITATION)
+            ====================================================== -->
+            <div class="lang-switcher-container" id="lang-switcher">
+                <button class="lang-btn active" data-lang="en" aria-label="Switch to English" title="English">
+                    <span class="lang-text">ENG</span>
+                </button>
+                <button class="lang-btn" data-lang="am" aria-label="Switch to Amharic" title="አማርኛ">
+                    <span class="lang-text">AMH</span>
+                </button>
+            </div>
+
+            <!-- ── ENVELOPE DECORATIVE SECTION ────────────────── -->
+            <div class="inv-block envelope-section">
+                <div class="envelope-header">
+                    <p class="envelope-sub" data-i18n="envelope_sub">With great joy and gratitude, we cordially invite
+                        you</p>
+                    <h1 class="envelope-title sage-text" data-i18n="groom_name">Eskias Wendimu</h1>
+                    <h2 class="envelope-title sage-text">&amp; </h2>
+                    <h1 class="envelope-title sage-text" data-i18n="bride_name">Tehtina Melkamu</h1>
+                </div>
+                <div class="static-envelope-container">
+                    <img src="envlopedecor.png" class="static-envelope-img" alt="Envelope">
+                </div>
+            </div>
+
+            <!-- ── GOLD DIVIDER ───────────────────────── -->
+            <div class="gold-rule"><span></span><svg viewBox="0 0 32 32">
+                    <circle cx="16" cy="16" r="5" fill="#BF953F" />
+                </svg><span></span></div>
+            <p class="invitation-body" data-i18n="invitation_body">“This is the day that the Lord has made; let us
+                rejoice and be glad in it.”<br><strong>Psalm 118:24</strong><br><br>We warmly invite you to join us
+                with your family and loved ones as we witness their marriage covenant and share in this joyful
+                occasion.</p>
+
+            <!-- ── MAIN COUPLE OVAL IMAGE SECTION ─────────────────── -->
+            <div class="inv-block picture5-section">
+                <div class="picture5-oval-wrapper">
+                    <img src="main img2.jpg" class="picture5-oval-img" alt="Eskias Wendimu and Tehtina Melkamu">
+                </div>
+            </div>
+
+
+            <!-- ── HERO ───────────────────────────────── -->
+            <!-- ── HERO / SAVE THE DATE ───────────────────── -->
+            <div class="inv-hero">
+                <img src="flowerdivider.svg" class="botanical-ornament" alt="Flower Divider">
+
+                <div class="save-the-date-section">
+                    <h2 class="std-main-title sage-text" data-i18n="std_main_title">SAVE THE DATE</h2>
+                    <p class="std-main-desc" data-i18n="std_main_desc">The wedding ceremony will take place on:<br>
+                        <strong>Saturday, January 9, 2027</strong><br>
+                        At <strong>1:00 PM (7:00 local Ethiopian time)</strong><br>
+                        International Evangelical Church (IEC)<br>
+                        Sarbet, opposite Kings Hotel, Addis Ababa.
+                    </p>
+
+                    <!-- Calendar Card -->
+                    <div class="calendar-card">
+                        <div class="cal-header-row">
+                            <span class="cal-month-name" data-i18n="cal_month">JANUARY 2027</span>
+                        </div>
+                        <div class="calendar-grid">
+                            <span class="cal-head" data-i18n="cal_mo">Mo</span>
+                            <span class="cal-head" data-i18n="cal_tu">Tu</span>
+                            <span class="cal-head" data-i18n="cal_we">We</span>
+                            <span class="cal-head" data-i18n="cal_th">Th</span>
+                            <span class="cal-head" data-i18n="cal_fr">Fr</span>
+                            <span class="cal-head" data-i18n="cal_sa">Sa</span>
+                            <span class="cal-head" data-i18n="cal_su">Su</span>
+
+                            <!-- Week 1: Jan 1 is Friday -->
+                            <span class="cal-num empty"></span>
+                            <span class="cal-num empty"></span>
+                            <span class="cal-num empty"></span>
+                            <span class="cal-num empty"></span>
+                            <span class="cal-num">1</span>
+                            <span class="cal-num">2</span>
+                            <span class="cal-num">3</span>
+
+                            <!-- Week 2 -->
+                            <span class="cal-num">4</span>
+                            <span class="cal-num">5</span>
+                            <span class="cal-num">6</span>
+                            <span class="cal-num">7</span>
+                            <span class="cal-num">8</span>
+                            <span class="cal-num cal-active"><span class="active-badge">9</span></span>
+                            <span class="cal-num">10</span>
+
+                            <!-- Week 3 -->
+                            <span class="cal-num">11</span>
+                            <span class="cal-num">12</span>
+                            <span class="cal-num">13</span>
+                            <span class="cal-num">14</span>
+                            <span class="cal-num">15</span>
+                            <span class="cal-num">16</span>
+                            <span class="cal-num">17</span>
+
+                            <!-- Week 4 -->
+                            <span class="cal-num">18</span>
+                            <span class="cal-num">19</span>
+                            <span class="cal-num">20</span>
+                            <span class="cal-num">21</span>
+                            <span class="cal-num">22</span>
+                            <span class="cal-num">23</span>
+                            <span class="cal-num">24</span>
+
+                            <!-- Week 5 -->
+                            <span class="cal-num">25</span>
+                            <span class="cal-num">26</span>
+                            <span class="cal-num">27</span>
+                            <span class="cal-num">28</span>
+                            <span class="cal-num">29</span>
+                            <span class="cal-num">30</span>
+                            <span class="cal-num">31</span>
+                        </div>
+
+
+                    </div>
+                </div>
+
+                <div class="countdown-container" id="countdown">
+                    <div class="countdown-box">
+                        <span class="countdown-number" id="days">00</span>
+                        <span class="countdown-label" data-i18n="days">Days</span>
+                    </div>
+                    <div class="countdown-box">
+                        <span class="countdown-number" id="hours">00</span>
+                        <span class="countdown-label" data-i18n="hours">Hrs</span>
+                    </div>
+                    <div class="countdown-box">
+                        <span class="countdown-number" id="minutes">00</span>
+                        <span class="countdown-label" data-i18n="minutes">Mins</span>
+                    </div>
+                    <div class="countdown-box">
+                        <span class="countdown-number" id="seconds">00</span>
+                        <span class="countdown-label" data-i18n="seconds">Secs</span>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- ── DAY PROGRAM & VENUE CARD (IMAGE-INSPIRED ELEGANT SECTION) ────────────────── -->
+            <div class="inv-block program-card-wrapper">
+                <div class="program-card">
+
+                    <!-- ── TOP CREAM PANEL: PROGRAM OF THE DAY ── -->
+                    <div class="program-top-panel">
+                        <h2 class="program-main-title" data-i18n="program_title">Our Church Program of the Day</h2>
+
+                        <div class="program-timeline-container">
+                            <!-- Center vertical line with heart pin -->
+                            <div class="program-vertical-line">
+                                <span class="program-heart-pin">♥</span>
+                            </div>
+
+                            <div class="program-items">
+
+                                <!-- Item 1: Preparation & Departure -->
+                                <div class="program-item">
+                                    <div class="program-icon-col">
+                                        <svg class="program-svg-icon" viewBox="0 0 64 64" fill="none"
+                                            stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
+                                                d="M16 14l4 14c0 3 2 5 5 5s5-2 5-5l4-14H16zM25 33v13M19 46h12" />
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
+                                                d="M36 14l4 14c0 3 2 5 5 5s5-2 5-5l4-14H36zM45 33v13M39 46h12" />
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"
+                                                d="M31 10c0-1.5 1.5-2.5 2.5-1 1-1.5 2.5-.5 2.5 1 0 2-2.5 3.5-2.5 3.5S31 12 31 10z"
+                                                fill="currentColor" fill-opacity="0.2" />
+                                            <circle cx="21" cy="10" r="1" fill="currentColor" />
+                                            <circle cx="49" cy="10" r="1" fill="currentColor" />
+                                        </svg>
+                                    </div>
+                                    <div class="program-text-col">
+                                        <h3 class="program-event-title" data-i18n="p1_title">Preparation &amp; Departure
+                                        </h3>
+                                        <span class="program-event-time" data-i18n="p1_time">9:00 AM</span>
+                                        <p class="program-event-desc" data-i18n="p1_desc">The Bride and Groom's
+                                            Preparation &amp; Departure</p>
+                                    </div>
+                                </div>
+
+                                <!-- Item 2: Wedding Procession -->
+                                <div class="program-item">
+                                    <div class="program-icon-col">
+                                        <svg class="program-svg-icon" viewBox="0 0 64 64" fill="none"
+                                            stroke="currentColor">
+                                            <circle cx="24" cy="38" r="13" stroke-width="1.6" />
+                                            <circle cx="40" cy="38" r="13" stroke-width="1.6" />
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                                d="M36 25l4-8 4 8h-8z" fill="currentColor" fill-opacity="0.15" />
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"
+                                                d="M35 17h10M40 12v5" />
+                                        </svg>
+                                    </div>
+                                    <div class="program-text-col">
+                                        <h3 class="program-event-title" data-i18n="p2_title">Wedding Procession</h3>
+                                        <span class="program-event-time" data-i18n="p2_time">12:00 PM</span>
+                                        <p class="program-event-desc" data-i18n="p2_desc">Joyful wedding procession</p>
+                                    </div>
+                                </div>
+
+                                <!-- Item 3: Wedding Ceremony -->
+                                <div class="program-item">
+                                    <div class="program-icon-col">
+                                        <svg class="program-svg-icon" viewBox="0 0 64 64" fill="none"
+                                            stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                                d="M32 52V30M24 48l16-16M40 48L24 32" />
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"
+                                                d="M32 20c-2-2.5-5-2.5-6 0-1.2 2.5 6 7 6 7s7.2-4.5 6-7c-1-2.5-4-2.5-6 0z"
+                                                fill="currentColor" fill-opacity="0.2" />
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"
+                                                d="M16 22c-1.2-1.5-3-1.5-3.5 0-.7 1.5 3.5 4 3.5 4s4.2-2.5 3.5-4c-.5-1.5-2.3-1.5-3.5 0z"
+                                                fill="currentColor" fill-opacity="0.2" />
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"
+                                                d="M48 22c-1.2-1.5-3-1.5-3.5 0-.7 1.5 3.5 4 3.5 4s4.2-2.5 3.5-4c-.5-1.5-2.3-1.5-3.5 0z"
+                                                fill="currentColor" fill-opacity="0.2" />
+                                            <circle cx="32" cy="8" r="1.5" fill="currentColor" />
+                                            <circle cx="12" cy="34" r="1.5" fill="currentColor" />
+                                            <circle cx="52" cy="34" r="1.5" fill="currentColor" />
+                                        </svg>
+                                    </div>
+                                    <div class="program-text-col">
+                                        <h3 class="program-event-title" data-i18n="p3_title">Wedding Ceremony</h3>
+                                        <span class="program-event-time" data-i18n="p3_time">1:00 PM (7:00 LT)</span>
+                                        <p class="program-event-desc" data-i18n="p3_desc">Wedding Ceremony at
+                                            International Evangelical Church (IEC)</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ── BOTTOM DARK SAGE PANEL: VENUE & SKETCH ── -->
+                    <div class="program-bottom-panel">
+                        <h2 class="program-venue-title" data-i18n="program_venue_title">Event Location</h2>
+                        <p class="program-venue-desc" data-i18n="program_venue_desc">
+                            Our wedding ceremony will be held at:<br>
+                            <strong>International Evangelical Church (IEC)</strong><br>
+                            Sarbet, opposite Kings Hotel, Addis Ababa.
+                        </p>
+
+                        <a href="#location-journey" class="program-route-btn" data-i18n="program_route_btn">GET
+                            DIRECTIONS</a>
+
+                        <!-- Hand-drawn Venue Sketch Vector -->
+                        <div class="program-venue-sketch-wrap">
+                            <img src="weddingplace.svg" class="program-venue-sketch-img" alt="Wedding Location Sketch">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- ── GOLD DIVIDER ───────────────────────── -->
+            <div class="gold-rule"><span></span><svg viewBox="0 0 32 32">
+                    <circle cx="16" cy="16" r="5" fill="#BF953F" />
+                </svg><span></span></div>
+
+
+            <!-- ── LOCATION JOURNEY ──────────────────── -->
+            <div class="location-journey-section" id="location-journey">
+                <div class="journey-header">
+
+                    <p class="journey-sub-title" data-i18n="journey_sub_title">Our Day Journey</p>
+                    <p class="journey-schedule-label" data-i18n="journey_schedule_label">JANUARY 9, 2027 &nbsp;PROGRAM
+                        SCHEDULE</p>
+                </div>
+
+                <div class="journey-track-wrap" id="journey-track-wrap">
+
+                    <!-- S-Curve SVG spine running through the center -->
+                    <div class="journey-svg-wrap">
+                        <svg class="journey-spine-svg" id="journey-path-svg" viewBox="0 0 141.045 1004.32"
+                            preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background path -->
+                            <path class="journey-bg-path"
+                                d="M58.0426 2.00616C58.0426 2.00616 90.4282 26.0695 105.543 46.5062C174.46 139.692 -3.43321 212.391 10.0426 327.506C22.0252 429.866 139.102 454.949 138.543 558.006C137.972 663.026 -0.279206 685.023 2.54261 790.006C5.1322 886.35 128.043 1002.51 128.043 1002.51"
+                                stroke="#6E7E63" stroke-width="20" stroke-linecap="round" />
+                            <!-- Animated progress stroke path -->
+                            <path id="journey-track" class="journey-animated-path"
+                                d="M58.0426 2.00616C58.0426 2.00616 90.4282 26.0695 105.543 46.5062C174.46 139.692 -3.43321 212.391 10.0426 327.506C22.0252 429.866 139.102 454.949 138.543 558.006C137.972 663.026 -0.279206 685.023 2.54261 790.006C5.1322 886.35 128.043 1002.51 128.043 1002.51"
+                                stroke="#6E7E63" stroke-width="20" stroke-linecap="round" />
+                        </svg>
+                    </div>
+
+                    <!-- ── STOP 1: HIS HOUSE (Image first, Text second) ── -->
+                    <div class="j-row" data-stop="0">
+                        <div class="j-media-col">
+                            <div class="j-img-wrapper">
+                                <img src="journey_his_house.png" alt="His House Illustration" class="j-img">
+                            </div>
+                        </div>
+                        <div class="j-text-col">
+                            <div class="j-card">
+                                <h3 class="stop-title" data-i18n="j1_title">GROOM'S PREPARATION</h3>
+                                <span class="stop-time" data-i18n="j1_time">9:00 AM</span>
+                                <p class="stop-desc" data-i18n="j1_desc">The Bride and Groom's Preparation &amp;
+                                    Departure</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ── STOP 2: HER HOUSE (Text on Left, Image on Right) ── -->
+                    <div class="j-row reverse" data-stop="1">
+                        <div class="j-media-col">
+                            <div class="j-img-wrapper">
+                                <img src="journey_her_house.png" alt="Her House Illustration" class="j-img">
+                            </div>
+                        </div>
+                        <div class="j-text-col">
+                            <div class="j-card">
+                                <h3 class="stop-title" data-i18n="j2_title">BRIDE'S PREPARATION</h3>
+                                <span class="stop-time" data-i18n="j2_time">9:00 AM</span>
+                                <p class="stop-desc" data-i18n="j2_desc">The Bride and Groom's Preparation &amp;
+                                    Departure</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ── STOP 3: WEDDING PROCESSION (Image first, Text second) ── -->
+                    <div class="j-row" data-stop="2">
+                        <div class="j-media-col">
+                            <div class="j-img-wrapper">
+                                <img src="journey_church.png" alt="Church Ceremony Illustration" class="j-img">
+                            </div>
+                        </div>
+                        <div class="j-text-col">
+                            <div class="j-card">
+                                <h3 class="stop-title" data-i18n="j3_title">WEDDING PROCESSION</h3>
+                                <span class="stop-time" data-i18n="j3_time">12:00 PM</span>
+                                <p class="stop-desc" data-i18n="j3_desc">The wedding procession begins</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ── STOP 4: WEDDING CEREMONY (Text on Left, Image on Right) ── -->
+                    <div class="j-row reverse" data-stop="3">
+                        <div class="j-media-col">
+                            <div class="j-img-wrapper">
+                                <img src="journey_gazebo.png" alt="Garden Photoshoot Illustration" class="j-img">
+                            </div>
+                        </div>
+                        <div class="j-text-col">
+                            <div class="j-card">
+                                <h3 class="stop-title" data-i18n="j4_title">WEDDING CEREMONY</h3>
+                                <span class="stop-time" data-i18n="j4_time">1:00 PM</span>
+                                <p class="stop-desc" data-i18n="j4_desc">Wedding Ceremony at International Evangelical
+                                    Church (IEC)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ── STOP 5: CELEBRATION (Image first, Text second) ── -->
+                    <div class="j-row" data-stop="4">
+                        <div class="j-media-col">
+                            <div class="j-img-wrapper">
+                                <img src="journey_gate.png" alt="Dinner & Celebration Illustration" class="j-img">
+                            </div>
+                        </div>
+                        <div class="j-text-col">
+                            <div class="j-card">
+                                <h3 class="stop-title" data-i18n="j5_title">CELEBRATION & PICTURE</h3>
+                                <span class="stop-time" data-i18n="j5_time">After Ceremony</span>
+                                <p class="stop-desc" data-i18n="j5_desc">Sharing in this joyful occasion with family and
+                                    loved ones
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- ── GOLD DIVIDER ───────────────────────── -->
+            <div class="gold-rule"><span></span><svg viewBox="0 0 32 32">
+                    <circle cx="16" cy="16" r="5" fill="#BF953F" />
+                </svg><span></span></div>
+
+            <!-- ── VENUE ──────────────────────────────── -->
+            <div class="inv-block">
+                <h2 class="block-title sage-text" data-i18n="venue_title">The Venue</h2>
+                <h3 class="venue-name" data-i18n="venue_name">International Evangelical Church (IEC)</h3>
+                <p class="venue-address" data-i18n="venue_address">Sarbet, opposite Kings Hotel, Addis Ababa.</p>
+                <div class="map-container">
+                    <iframe class="map-iframe"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.7250870408193!2d38.73601457546595!3d8.997424591062659!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b842a49cee937%3A0xf179d6125f5e3a09!2sInternational%20Evangelical%20Church!5e0!3m2!1sen!2set!4v1785494109897!5m2!1sen!2set"
+                        title="International Evangelical Church Map" allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </div>
+
+            <!-- ── GOLD DIVIDER ───────────────────────── -->
+            <div class="gold-rule"><span></span><svg viewBox="0 0 32 32">
+                    <circle cx="16" cy="16" r="5" fill="#BF953F" />
+                </svg><span></span></div>
+
+            <!-- ── GIFTS & DONATIONS ───────────────────── -->
+            <div class="inv-block" id="gifts-block">
+                <h2 class="block-title sage-text" data-i18n="gifts_title">Gifts &amp; Love</h2>
+                <p class="gifts-desc" data-i18n="gifts_desc">Your presence is the greatest gift of all. For gifts and to
+                    show some love, donate here:</p>
+                <div class="gifts-card">
+                    <div class="gifts-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                            stroke-linecap="round" stroke-linejoin="round" class="gifts-icon">
+                            <rect x="3" y="8" width="18" height="4" rx="1"></rect>
+                            <path d="M12 8v13"></path>
+                            <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"></path>
+                            <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5">
+                            </path>
+                        </svg>
+                    </div>
+                    <div class="gifts-details">
+                        <div class="gifts-row">
+                            <span class="gifts-label" data-i18n="gifts_account_label">Account Name</span>
+                            <span class="gifts-value">Eskias Wendimu &amp; Tehtina Melkamu</span>
+                        </div>
+                        <div class="gifts-row">
+                            <span class="gifts-label" data-i18n="gifts_bank_label">Commercial Bank of Ethiopia (CBE)</span>
+                            <span class="gifts-value" id="gift-account-number">1000273113669</span>
+                        </div>
+                    </div>
+                    <button type="button" class="gifts-copy-btn sage-gradient-bg" id="gifts-copy-btn"
+                        onclick="copyGiftAccount()" data-i18n="gifts_copy_btn">
+                        Copy Account Number
+                    </button>
+                </div>
+            </div>
+
+            <!-- ── GOLD DIVIDER ───────────────────────── -->
+            <div class="gold-rule"><span></span><svg viewBox="0 0 32 32">
+                    <circle cx="16" cy="16" r="5" fill="#BF953F" />
+                </svg><span></span></div>
+
+            <!-- ── RSVP ───────────────────────────────── -->
+            <div class="inv-block" id="rsvp-block">
+                <h2 class="block-title sage-text" data-i18n="rsvp_title">Kindly RSVP</h2>
+                <p class="rsvp-subtitle" data-i18n="rsvp_subtitle">Please respond by December 31, 2026</p>
+                <div class="rsvp-form-container">
+                    <form id="rsvp-form" onsubmit="handleRSVPSubmit(event)">
+                        <div class="form-group">
+                            <input type="text" id="rsvp-name" class="rsvp-input" placeholder=" " required>
+                            <label for="rsvp-name" class="form-label" data-i18n="label_fullname">Full Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="rsvp-email" class="rsvp-input" placeholder=" " required>
+                            <label for="rsvp-email" class="form-label" data-i18n="label_email">Email Address</label>
+                        </div>
+                        <div class="attendance-group">
+                            <label class="radio-label">
+                                <input type="radio" name="attendance" value="attending" checked required>
+                                <span class="radio-custom"></span><span data-i18n="radio_accepts">Joyfully
+                                    Accepts</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="attendance" value="declining" required>
+                                <span class="radio-custom"></span><span data-i18n="radio_declines">Regretfully
+                                    Declines</span>
+                            </label>
+                        </div>
+                        <div class="form-group">
+                            <select id="rsvp-guests" class="rsvp-input" style="padding-left:5px;">
+                                <option value="1" data-i18n="option_1guest">1 Guest</option>
+                                <option value="2" data-i18n="option_2guests">2 Guests (Maximum)</option>
+                            </select>
+                            <label for="rsvp-guests" class="form-label"
+                                style="top:-12px;font-size:.95rem;color:var(--gold-dark);"
+                                data-i18n="label_guests">Number of Guests</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="rsvp-message" class="rsvp-input" placeholder=" ">
+                            <label for="rsvp-message" class="form-label" data-i18n="label_wishes">Wishes / Dietary
+                                Notes</label>
+                        </div>
+                        <button type="submit" class="rsvp-submit-btn sage-gradient-bg" data-i18n="rsvp_submit">Send
+                            Response</button>
+                    </form>
+                </div>
+                <div class="rsvp-success-overlay" id="rsvp-success-overlay">
+                    <svg class="success-icon" viewBox="0 0 24 24">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <h3 class="success-title" data-i18n="rsvp_success_title">Thank You!</h3>
+                    <p class="success-message" id="success-message">Your response has been saved. We can't wait to
+                        celebrate with you!</p>
+                </div>
+            </div>
+
+            <!-- ── GOLD DIVIDER ───────────────────────── -->
+            <div class="gold-rule"><span></span><svg viewBox="0 0 32 32">
+                    <circle cx="16" cy="16" r="5" fill="#BF953F" />
+                </svg><span></span></div>
+
+            <!-- ── SMALL GALLERY ───────────────────────── -->
+            <div class="inv-block" id="gallery-block">
+                <h2 class="block-title sage-text" data-i18n="gallery_title">Our Moments</h2>
+                <p class="gallery-subtitle" data-i18n="gallery_subtitle">A glimpse of our journey together</p>
+                <div class="mini-gallery-grid">
+                    <div class="mini-gallery-item">
+                        <img src="Collection.jpg" alt="Eskias &amp; Tehtina — Moment 1" loading="lazy">
+                    </div>
+                    <div class="mini-gallery-item">
+                        <img src="Collection 2.jpg" alt="Eskias &amp; Tehtina — Moment 2" loading="lazy">
+                    </div>
+                    <div class="mini-gallery-item">
+                        <img src="Collection3.jpg" alt="Eskias &amp; Tehtina — Moment 3" loading="lazy">
+                    </div>
+                    <div class="mini-gallery-item">
+                        <img src="Collection 4.jpg" alt="Eskias &amp; Tehtina — Moment 4" loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── GOLD DIVIDER ───────────────────────── -->
+            <div class="gold-rule"><span></span><svg viewBox="0 0 32 32">
+                    <circle cx="16" cy="16" r="5" fill="#BF953F" />
+                </svg><span></span></div>
+
+            <!-- ── THANK YOU CARDS ─────────────────────── -->
+            <div class="inv-block" id="thankyou-block">
+                <h2 class="block-title sage-text" data-i18n="thankyou_title">Thank You Card</h2>
+                <p class="thankyou-subtitle" data-i18n="thankyou_subtitle">A small token of our gratitude — print or
+                    share with love</p>
+
+                <!-- Stacked front / back card -->
+                <div class="ty-stack-scene" id="ty-stack-scene">
+                    <!-- Back card (Card 2 — rotated behind) -->
+                    <img src="Card2.jpg" alt="Thank You Card – Back" class="ty-stack-card ty-stack-back"
+                        id="tycard-img-2">
+                    <!-- Front card (Card 1 — on top) -->
+                    <img src="Card 1.jpg" alt="Thank You Card – Front" class="ty-stack-card ty-stack-front"
+                        id="tycard-img-1">
+                </div>
+
+                <!-- Single download button -->
+                <button class="ty-download-btn" id="ty-download-all" onclick="downloadThankyouCards()"
+                    data-i18n="thankyou_btn">
+                    Download Thank You Card
+                </button>
+            </div>
+
+            <!-- ── CLOSING ─────────────────────────────── -->
+            <div class="gold-rule"><span></span><svg viewBox="0 0 32 32">
+                    <circle cx="16" cy="16" r="5" fill="#BF953F" />
+                </svg><span></span></div>
+            <footer class="closing-message">
+                <h3 class="closing-text calligraphy" data-i18n="closing_love">With love and respect,</h3>
+                <h2 class="closing-text calligraphy sage-text" data-i18n="couple_names">Eskias Wendimu &amp; Tehtina
+                    Melkamu</h2>
+                <p class="closing-subtext" data-i18n="closing_address">Sarbet, Addis Ababa · Ethiopia</p>
+            </footer>
+
+            <!-- ── FLOWER DIVIDER ──────────────────────── -->
+            <div class="flower-divider-wrap">
+                <img src="flowerdivider.svg" alt="Floral Divider" class="flower-divider-img">
+            </div>
+
+        </div><!-- /invitation-page -->
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
